@@ -169,7 +169,6 @@ jobs:
     # La clase ajusta el idioma del PDF (/Lang) a partir de «idioma»; el paso
     # «Comprobar etiquetado del PDF» verifica que el /Lang resultante coincide.
     - name: Configurar idioma (${{ matrix.idioma }})
-      if: matrix.idioma != 'espanol'
       env:
         IDIOMA: ${{ matrix.idioma }}
       run: |
