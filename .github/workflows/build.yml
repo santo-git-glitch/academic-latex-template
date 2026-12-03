@@ -132,20 +132,20 @@ jobs:
         include:
           - nombre: principal
             texlive: latest
-            idioma: espanol
-            lang: es
+            idioma: ingles
+            lang: en-GB
             principal: true
             ua: '2'
           - nombre: texlive-2025
             texlive: '2025'
-            idioma: espanol
-            lang: es
+            idioma: ingles
+            lang: en-GB
             principal: false
             ua: '2'
           - nombre: texlive-2024
             texlive: '2024'
-            idioma: espanol
-            lang: es
+            idioma: ingles
+            lang: en-GB
             principal: false
             ua: ''
           - nombre: valenciano
